@@ -1,0 +1,10 @@
+{
+  "name": "projeto-final-css",
+  "version": "1.0.0",
+  "description": "Projeto final focado em CSS — layout tipo Frontend Mentor",
+  "scripts": {
+    "start": "npx serve . -l 5000"
+  },
+  "author": "",
+  "license": "MIT"
+}

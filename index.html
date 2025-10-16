@@ -1,0 +1,174 @@
+[!doctype html]
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Single-page developer portfolio — CSS Challenge</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand-wrap">
+          <a class="brand" href="#">Frontend Mentor</a>
+          <span class="badge premium">PREMIUM</span>
+        </div>
+
+        <nav class="top-actions">
+          <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="steps container">
+        <ol class="steps-list">
+          <li class="active"><strong>STEP 1</strong><span>Start challenge</span></li>
+          <li><strong>STEP 2</strong><span>Submit solution</span></li>
+          <li><strong>STEP 3</strong><span>Improve solution</span></li>
+          <li><strong>STEP 4</strong><span>Review solutions</span></li>
+        </ol>
+      </section>
+
+      <section class="challenge container">
+        <div class="challenge-card">
+          <div class="card-left">
+            <div class="card-top">
+              <div class="topic-tags">
+                <span class="pill">HTML</span>
+                <span class="pill">CSS</span>
+                <span class="pill">JS</span>
+              </div>
+              <h1>Single-page developer portfolio</h1>
+              <p class="sub">Test your HTML and CSS skills with this portfolio site. Basic JS knowledge is needed for the form validation.</p>
+              <p class="cta-row">
+                <a class="btn primary" href="#">START CHALLENGE</a>
+              </p>
+            </div>
+
+            <div class="card-info-grid">
+              <div class="info-box">
+                <h3>Brief</h3>
+                <p>Your challenge is to build out this single-page portfolio and get it looking as close to the design as possible.</p>
+              </div>
+              <div class="info-box">
+                <h3>Assets provided</h3>
+                <ul>
+                  <li>Figma design files</li>
+                  <li>Mobile, tablet & desktop layouts</li>
+                </ul>
+              </div>
+              <div class="info-box">
+                <h3>Ideas to test yourself</h3>
+                <ol>
+                  <li>Try a pre-processor such as Sass</li>
+                  <li>Get the layout as close as possible</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+
+          <aside class="card-right">
+            <div class="preview">
+              <div class="preview-placeholder">Preview Image</div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="faqs container">
+        <h2 class="center">CHALLENGE FAQS</h2>
+        <div class="faq-list">
+          <div class="faq-row">
+            <button id="faq-btn-1" class="faq-item" aria-expanded="false" aria-controls="faq-1">How can I get help if I'm stuck on a challenge?<span class="plus">+</span></button>
+            <div id="faq-1" class="faq-detail" hidden>
+              <p>Join the community Discord or the challenge discussion thread. Share your code, describe the issue and the steps you've tried. People typically respond with suggestions and hints rather than full solutions.</p>
+            </div>
+          </div>
+
+          <div class="faq-row">
+            <button id="faq-btn-2" class="faq-item" aria-expanded="false" aria-controls="faq-2">How do I submit my solution?<span class="plus">+</span></button>
+            <div id="faq-2" class="faq-detail" hidden>
+              <p>Typically you upload your solution to a public GitHub repository and submit the link in the challenge UI. Make sure your README explains how to view the project (index.html) and any build steps if applicable.</p>
+            </div>
+          </div>
+
+          <div class="faq-row">
+            <button id="faq-btn-3" class="faq-item" aria-expanded="false" aria-controls="faq-3">Is there an official solution I can take a look at?<span class="plus">+</span></button>
+            <div id="faq-3" class="faq-detail" hidden>
+              <p>Some challenges provide an official solution or reference; otherwise look at community solutions after you've finished to learn alternate approaches and improvements.</p>
+            </div>
+          </div>
+
+          <div class="faq-row">
+            <button id="faq-btn-4" class="faq-item" aria-expanded="false" aria-controls="faq-4">Do I get a code review when I post my solution?<span class="plus">+</span></button>
+            <div id="faq-4" class="faq-detail" hidden>
+              <p>Reviews depend on the community or platform features. You can ask for feedback in the discussion channels or request a peer review from someone experienced.</p>
+            </div>
+          </div>
+
+          <div class="faq-row">
+            <button id="faq-btn-5" class="faq-item" aria-expanded="false" aria-controls="faq-5">Can I use libraries/frameworks on these projects?<span class="plus">+</span></button>
+            <div id="faq-5" class="faq-detail" hidden>
+              <p>Yes; however many challenges are intended to practise your HTML/CSS skills. If you use frameworks, note what is framework-specific in your README so reviewers can evaluate appropriately.</p>
+            </div>
+          </div>
+
+          <div class="faq-row">
+            <button id="faq-btn-6" class="faq-item" aria-expanded="false" aria-controls="faq-6">Can I use these projects in my portfolio?<span class="plus">+</span></button>
+            <div id="faq-6" class="faq-detail" hidden>
+              <p>Yes. These projects are perfect for portfolios. Replace placeholder content with your own, add screenshots, and host the final site so employers can preview it easily.</p>
+            </div>
+          </div>
+
+          <div class="faq-row">
+            <button id="faq-btn-7" class="faq-item" aria-expanded="false" aria-controls="faq-7">How often are new challenges added?<span class="plus">+</span></button>
+            <div id="faq-7" class="faq-detail" hidden>
+              <p>Frequency varies. Check the announcements or subscribe to updates to be notified of new challenges and featured solutions.</p>
+            </div>
+          </div>
+
+          <div class="faq-row">
+            <button id="faq-btn-8" class="faq-item" aria-expanded="false" aria-controls="faq-8">What is the difference between the desktop/mobile design images?<span class="plus">+</span></button>
+            <div id="faq-8" class="faq-detail" hidden>
+              <p>They show how the layout should adapt across breakpoints. Use the mobile design for small screens and scale up to tablet/desktop guidelines to match spacing and alignment.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="discord-cta container">
+        <div class="discord-box">
+          <h3>Join our Discord community</h3>
+          <p>Join thousands of Frontend Mentor community members taking the challenges, sharing resources, and helping each other.</p>
+          <a class="btn primary">JOIN OUR DISCORD</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand small" href="#">Frontend Mentor</a>
+          <p class="muted">Feito para praticar CSS e HTML</p>
+        </div>
+        <div class="footer-links">
+          <a href="#">FAQ</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
